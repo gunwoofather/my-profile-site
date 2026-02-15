@@ -1,0 +1,85 @@
+/* Custom styles - complementing Tailwind CSS */
+
+/* Nav links */
+.nav-link {
+  @apply text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors font-medium text-base;
+}
+
+.mobile-nav-link {
+  @apply text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors font-medium px-2 py-1;
+}
+
+/* Navbar scrolled state */
+.navbar-scrolled {
+  @apply bg-white/80 dark:bg-gray-900/80 backdrop-blur-md shadow-sm;
+}
+
+/* Skill cards */
+.skill-card {
+  @apply bg-white dark:bg-gray-800 p-5 rounded-xl shadow-sm text-center
+         hover:shadow-md hover:-translate-y-1 transition-all duration-300;
+}
+
+/* Project cards */
+.project-card {
+  @apply bg-white dark:bg-gray-800 rounded-xl shadow-sm overflow-hidden
+         hover:shadow-lg hover:-translate-y-1 transition-all duration-300;
+}
+
+/* Tags */
+.tag {
+  @apply px-3 py-1 bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400
+         text-xs font-medium rounded-full;
+}
+
+/* Hero fade-in animation */
+.animate-fade-in {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Section scroll animations */
+.section-animate {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.section-animate.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a5b4fc;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #818cf8;
+}
+
+/* Skill bar animation */
+.skill-card .bg-indigo-500,
+.skill-card .bg-violet-500 {
+  transition: width 1s ease-out;
+}
